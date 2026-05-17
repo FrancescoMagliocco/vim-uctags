@@ -110,7 +110,7 @@ though I haven't tried many others) to manage your plugins, first place the
 following in your *.vimrc* (Don't close Vim after doing so):
 
 ```vim
-Plugin 'FrancesoMagliocco/vim-uctags'
+Plugin 'FrancescoMagliocco/vim-uctags'
 ```
 
 While still in your *.vimrc*, run the following commands:
